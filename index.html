@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Croquet Upstairs: croquet pinball for iPhone</title>
+<meta name="description" content="Croquet pinball for iPhone. Every stroke of a mallet swaps the hedges: roses sink, lemons rise. Climb 24 free gardens, no ads, no account. Coming soon.">
+<link rel="canonical" href="https://nguyenvanlamm.github.io/croquet-upstairs-site/">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<meta name="theme-color" content="#4F8646">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Croquet Upstairs">
+<meta property="og:title" content="Croquet Upstairs: every stroke swaps the hedges">
+<meta property="og:description" content="Croquet pinball for iPhone. Every stroke of a mallet swaps the hedges: roses sink, lemons rise. Climb 24 free gardens, no ads, no account. Coming soon.">
+<meta property="og:url" content="https://nguyenvanlamm.github.io/croquet-upstairs-site/">
+<meta property="og:image" content="https://nguyenvanlamm.github.io/croquet-upstairs-site/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The name Croquet Upstairs beside the same lawn twice: rose hedges up before a stroke, lemon hedges up after it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://nguyenvanlamm.github.io/croquet-upstairs-site/assets/og.jpg">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": ["VideoGame", "MobileApplication"], "name": "Croquet Upstairs", "description": "Croquet pinball for iPhone. Every stroke of a mallet swaps the hedges: roses sink, lemons rise. Climb 24 free gardens, no ads, no account. Coming soon.", "url": "https://nguyenvanlamm.github.io/croquet-upstairs-site/", "image": "https://nguyenvanlamm.github.io/croquet-upstairs-site/assets/og.jpg", "genre": ["Pinball", "Arcade"], "gamePlatform": "iPhone", "operatingSystem": "iOS", "applicationCategory": "GameApplication", "inLanguage": "en", "isAccessibleForFree": true, "creativeWorkStatus": "Coming soon to the App Store"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "The first 24 gardens and the Daily Round are free. The Upper Gardens ($3.99, once) opens 24 more. The Tea Tray ($1.49) holds 5 teas and 5 whistles. Nothing else is for sale."}}, {"@type": "Question", "name": "Do I need to know croquet?", "acceptedAnswer": {"@type": "Answer", "text": "No. Tap the left side to swing the left mallet, the right side for the right one. The first garden shows the rest."}}, {"@type": "Question", "name": "What happens when I run out of strokes?", "acceptedAnswer": {"@type": "Answer", "text": "Start the garden again for free, or drink a tea for five more strokes and carry on where you were."}}, {"@type": "Question", "name": "Are there ads?", "acceptedAnswer": {"@type": "Answer", "text": "No."}}, {"@type": "Question", "name": "What do you collect?", "acceptedAnswer": {"@type": "Answer", "text": "Nothing. Your progress stays on your phone. The privacy policy is short."}}, {"@type": "Question", "name": "Does it work offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Only the shop needs a connection."}}]}
+</script>
+<link rel="preload" href="assets/kurale_regular.woff" as="font" type="font/woff" crossorigin>
+<style>
+@font-face{font-family:Kurale;src:url(assets/kurale_regular.woff) format("woff");font-display:swap}
+@font-face{font-family:Podkova;font-weight:500;src:url(assets/podkova_medium.woff) format("woff");font-display:swap}
+@font-face{font-family:Podkova;font-weight:700;src:url(assets/podkova_bold.woff) format("woff");font-display:swap}
+:root{--leaf:#4F8646;--deep:#3F6F3B;--night:#2C4A2B;--lawn:#7FB557;--lawn2:#6FA24B;--cream:#FCF5E1;--sand:#F1E7C8;--soft:#4C6349;--berry:#C83F5B;--berryd:#8F2740;--stone:#EFE5C6;--riser:#C9B78C}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--night);font:500 19px/1.55 Podkova,Georgia,serif}
+h1,h2,h3{font-family:Kurale,Georgia,serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0}a{color:var(--deep);text-underline-offset:4px;text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--berry);outline-offset:4px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:var(--cream);padding:12px 16px;z-index:9}
+footer{background:var(--night);color:var(--cream)}footer .wrap{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center;padding-top:26px;padding-bottom:26px}
+footer span{margin-right:auto}footer a{color:var(--cream);display:inline-block;padding:12px 0}
+
+.hero{background:var(--leaf);color:var(--cream);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 400px;gap:56px;align-items:center;padding-top:44px}
+.name{display:flex;align-items:center;gap:12px;font-weight:700;margin-bottom:44px}.name img{border-radius:11px}
+h1{font-size:clamp(46px,7.2vw,88px);line-height:1.02}
+.lead{font-size:22px;max-width:27em;margin-top:22px}
+.soon{display:inline-block;background:var(--berry);box-shadow:0 5px 0 var(--berryd);border-radius:8px;padding:13px 22px;font-weight:700;margin-top:32px}
+.free{margin-top:20px;padding-bottom:44px}
+.swing{display:block;position:relative;width:100%;padding:0;border:0;background:var(--lawn);cursor:pointer;border-radius:14px 14px 0 0;overflow:hidden;aspect-ratio:393/690;align-self:end;color:inherit;font:inherit;-webkit-tap-highlight-color:transparent}
+.swing img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+.swing img+img{opacity:0}.swing[data-up=lemon] img+img{opacity:1}
+.swing b{position:absolute;left:50%;top:47%;transform:translateX(-50%);white-space:nowrap;background:var(--cream);color:var(--night);border-radius:8px;padding:9px 16px;box-shadow:0 4px 0 #1d331c55;font-size:18px}
+.swing:focus-visible{outline-offset:-6px;outline-color:var(--cream)}
+.wall{height:26px;background:repeating-linear-gradient(90deg,#DED0A9 0 58px,#C9B78C 58px 62px,#E6DAB8 62px 128px,#C9B78C 128px 132px,#D3C298 132px 176px,#C9B78C 176px 180px);border-top:6px solid var(--stone)}
+section{padding:84px 0}h2{font-size:clamp(34px,4.6vw,54px)}
+.how{background:linear-gradient(var(--lawn) 0 50%,var(--lawn2) 0) 0 0/100% 148px}
+.how .wrap{display:grid;grid-template-columns:5fr 7fr;gap:56px}
+.how h2{position:sticky;top:40px;align-self:start}
+.how ol{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.how li{background:var(--cream);border-radius:10px;box-shadow:0 5px 0 #2C4A2B40;padding:22px 26px}
+.how h3{font-size:27px;margin-bottom:6px}
+.up{padding-bottom:96px}.up .intro{max-width:36em;margin-top:16px}
+.stairs{display:grid;grid-template-columns:repeat(4,1fr);margin:56px 0 0;padding:0;list-style:none;align-items:end}
+.stairs li{background:var(--sand);border-top:12px solid var(--lawn)}
+.stairs li+li{border-left:4px solid var(--riser)}
+.stairs li:nth-child(2){padding-bottom:56px}.stairs li:nth-child(3){padding-bottom:112px}.stairs li:nth-child(4){padding-bottom:168px}
+.stairs img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.stairs div{padding:18px 18px 22px;min-height:186px}.stairs h3{font-size:26px;margin-bottom:4px}.stairs small{font-size:17px;display:block;margin-top:8px;color:var(--soft);font-weight:700}
+.help{background:var(--deep);color:var(--cream)}.help .wrap{display:grid;grid-template-columns:1fr 1fr;gap:28px 72px}
+.help h2{grid-column:1/-1;margin-bottom:12px}.help h3{font-size:30px;margin:14px 0 6px}.help svg{display:block}
+.help .note{grid-column:1/-1;border-top:2px solid #FCF5E155;padding-top:22px}
+.faq dl{margin:34px 0 0;columns:2;column-gap:64px}.faq dl>div{break-inside:avoid;padding-bottom:28px}
+dt{font-weight:700;font-size:21px}dd{margin:4px 0 0}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:28px;padding-top:26px}.name{margin-bottom:26px}.free{padding-bottom:0}.swing{max-width:400px;margin:0 auto}
+.how .wrap{grid-template-columns:1fr;gap:28px}.how h2{position:static}section{padding:60px 0}
+.stairs{grid-template-columns:1fr 1fr;gap:20px}.stairs li,.stairs li+li{border-left:0;padding-bottom:0!important;align-self:stretch}.stairs div{min-height:0}
+.help .wrap{grid-template-columns:1fr}.faq dl{columns:1}}
+@media(max-width:480px){body{font-size:18px}.lead{font-size:20px}.stairs{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){.swing img+img{transition:opacity .11s linear}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hero"><div class="wrap"><div>
+<p class="name"><img src="assets/icon.png" width="48" height="48" alt="">Croquet Upstairs</p>
+<h1>Every stroke swaps the hedges</h1>
+<p class="lead">Pinball with two croquet mallets, on lawns that climb a hillside. Hit the ball and the garden changes: roses sink, lemons rise.</p>
+<p class="soon">Coming soon to the App Store</p>
+<p class="free">For iPhone. 24 gardens free, no ads, no account.</p>
+</div>
+<button class="swing" type="button" data-up="rose">
+<img src="assets/roses.webp" srcset="assets/roses.webp 1x, assets/roses@2x.webp 2x" width="393" height="852" alt="A lawn in the game with the rose hedges standing and the lemon hedges sunk." fetchpriority="high">
+<img src="assets/lemons.webp" srcset="assets/lemons.webp 1x, assets/lemons@2x.webp 2x" width="393" height="852" alt="The same lawn after a stroke: lemon hedges standing, rose hedges sunk.">
+<b>Tap to swing</b></button>
+</div></header>
+<main id="main">
+<p class="skip" role="status" id="now"></p>
+<section class="how"><div class="wrap"><h2>One swing, two things to think about</h2>
+<ol><li><h3>Swing</h3><p>Tap left or right. The mallet hits, one stroke comes off your card, and the hedges swap: the ones standing sink, the sunken ones rise.</p></li><li><h3>Aim for where the gap will be</h3><p>The way out may be open now and closed after your swing. Sometimes the best shot is at a hedge that is about to go down.</p></li><li><h3>Run the hoops</h3><p>Each hoop gives two strokes back, once. A good line pays for itself.</p></li><li><h3>Climb</h3><p>Up the steps to the next lawn, and on to the peg on the top one. Miss, and the ball rolls back down to the lawn below.</p></li></ol></div></section>
+<div class="wall"></div>
+<section class="up"><div class="wrap"><h2>Forty-eight gardens, going up</h2>
+<p class="intro">Four estates of twelve gardens, each with something new on the lawn. A Daily Round waits at the gate every day.</p>
+<ol class="stairs"><li><img src="assets/rose.webp" width="560" height="420" alt="A lawn with hoops, a flower pot and hedges in front of the steps." loading="lazy"><div><h3>Rose Walk</h3><p>Hedges, hoops and flower pots.</p><small>Free</small></div></li><li><img src="assets/water.webp" width="560" height="420" alt="Two blue rills across a lawn, with hoops and hedges between them." loading="lazy"><div><h3>Water Garden</h3><p>Rills cross the lawn and carry the ball sideways.</p><small>Free</small></div></li><li><img src="assets/orchard.webp" width="560" height="420" alt="A peacock in front of two hoops and a stone divider." loading="lazy"><div><h3>Orchard</h3><p>A peacock walks up and down and is not amused.</p><small>The Upper Gardens</small></div></li><li><img src="assets/folly.webp" width="560" height="420" alt="Two burrows and a rill on one lawn." loading="lazy"><div><h3>The Folly</h3><p>Mole burrows: in at one, out at the other.</p><small>The Upper Gardens</small></div></li></ol></div></section>
+<section class="help"><div class="wrap"><h2>Two things in the hamper</h2>
+<div><svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path fill="currentColor" stroke="none" d="M4 8H17Q17 17 10.5 17Q4 17 4 8Z"/><path d="M17.5 8.6a3 2.8 0 0 1 0 5.6M4 20.4H17"/><path stroke-width="1.6" d="M8.5 5.4Q7.4 4 8.5 2.4M12.5 5.4Q11.4 4 12.5 2.4"/></svg><h3>Tea</h3><p>Five more strokes, any time. After the last one it also puts the ball back on your lawn.</p></div>
+<div><svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><g fill="currentColor" stroke="none"><circle cx="9" cy="14.5" r="6"/><rect x="8" y="8.5" width="14" height="5.4" rx="1.4"/></g><circle cx="9" cy="14.5" r="2.3" fill="#3F6F3B" stroke="none"/><path d="M12.6 5.6V3.2M16.2 5.6L17.4 3.6"/></svg><h3>Whistle</h3><p>Swaps the hedges without a stroke, for the moment when the wrong ones are up.</p></div>
+<p class="note">You start with two of each and earn more by winning gardens.</p></div></section>
+<section class="faq"><div class="wrap"><h2>Before you play</h2><dl><div><dt>What does it cost?</dt><dd>The first 24 gardens and the Daily Round are free. The Upper Gardens ($3.99, once) opens 24 more. The Tea Tray ($1.49) holds 5 teas and 5 whistles. Nothing else is for sale.</dd></div><div><dt>Do I need to know croquet?</dt><dd>No. Tap the left side to swing the left mallet, the right side for the right one. The first garden shows the rest.</dd></div><div><dt>What happens when I run out of strokes?</dt><dd>Start the garden again for free, or drink a tea for five more strokes and carry on where you were.</dd></div><div><dt>Are there ads?</dt><dd>No.</dd></div><div><dt>What do you collect?</dt><dd>Nothing. Your progress stays on your phone. The <a href="privacy.html">privacy policy</a> is short.</dd></div><div><dt>Does it work offline?</dt><dd>Yes. Only the shop needs a connection.</dd></div></dl></div></section>
+</main>
+<script>
+const s=document.querySelector('.swing'),n=document.getElementById('now');
+s.addEventListener('click',()=>{const l=s.dataset.up==='rose';s.dataset.up=l?'lemon':'rose';s.querySelector('b').hidden=true;n.textContent=(l?'Lemon':'Rose')+' hedges are up.'});
+</script>
+<footer><div class="wrap"><span>Croquet Upstairs, coming soon for iPhone</span><a href="support.html">Support</a><a href="privacy.html">Privacy</a></div></footer>
+</body>
+</html>

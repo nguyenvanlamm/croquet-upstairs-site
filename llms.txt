@@ -1,0 +1,14 @@
+# Croquet Upstairs
+
+> Croquet pinball for iPhone, coming soon to the App Store. Two mallets are the flippers, and every stroke swaps the hedges: the rose ones sink, the lemon ones rise.
+
+- 48 gardens in four estates (Rose Walk, Water Garden, Orchard, The Folly) and a Daily Round
+- Each stroke costs one from a card; hoops give two back, once each; the goal is the peg on the top lawn
+- 24 gardens and the Daily Round are free. Optional: The Upper Gardens ($3.99, once), 24 more gardens; Tea Tray ($1.49), 5 teas and 5 whistles
+- No ads, no account, no data collected; plays offline
+
+## Pages
+
+- [Home](https://nguyenvanlamm.github.io/croquet-upstairs-site/): what the game is and how it plays
+- [Support](https://nguyenvanlamm.github.io/croquet-upstairs-site/support.html): contact, rules, purchases
+- [Privacy](https://nguyenvanlamm.github.io/croquet-upstairs-site/privacy.html): what stays on the device
